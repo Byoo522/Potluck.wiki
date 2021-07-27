@@ -1,28 +1,27 @@
 ### Sign-up
-* As a USER, I can register for the application by entering my email, full name, password, and confirming my password
+* A user can register for the application by entering their full name, email, password, and confirm password
   * See a signup button that prompts inputs for username, email, password, confirm password, and complete signup button
-  * Enter a full name
-  * Enter an email
-  * Enter a password
-  * Enter a hashed password
-  * See a 'Complete Signup' button
-  * Redirects to user home upon successful registration validation
+  * See input for full name
+  * See input for an email
+  * See input for a password
+  * See input to enter confirmed password
+  * See a 'Signup' button
+  * Be redirected to user home page upon successful signup
 
 ### Login
-* As a USER, I can log into the application by entering my email or username and password, and be redirected to the user home page.
-  * See a login button that prompts inputs for email/username, password
-  * Enter an email
-  * Enter a password
+* A user can log in to the application by entering their email and password which will then redirect the user to the user home page.
+  * See input for user email
+  * See input to enter password
   * See a 'Login' button
   * Redirects the user to the user home page once they click the login button with the correct username/email and password
 
 ### Dashboard
-* As a LOGGED IN USER, I can see a navbar on the top of the page consisting of the Zorro icon, a search bar, balance amount, portfolio amount and logout button
+* A logged in user can see a navbar on the top of the page consisting of the logo icon, 'My Events', and logout button
   * See a 'Logout' button on user home page
-  * Ends user session and redirects to splash page once clicked
-  * Be redirected to user dashboard when you click on Zorro icon
-  * See a balance amount which will reflect the user's current balance that can be invested
-  * See a portfolio amount which will reflect the user's gains/loss amount in real-time based on their invested stocks
+  * Clicking 'Logout' will end the user's session and be redirected to the splash page
+  * Clicking the logo icon will redirect the user to the user's dashboard
+  * See displays of upcoming potluck events on the main page
+  * User can click on any of these events
 * As a LOGGED IN USER, I can view my Dashboard with a summary of my assets/stock.
   * See a section located under the navbar which displays sections of all the stocks that the user has invested in
   * Be able to click each individual stock that renders details on selected stock
