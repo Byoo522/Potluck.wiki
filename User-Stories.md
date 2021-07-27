@@ -1,4 +1,4 @@
-### Registration
+### Sign-up
 * As a USER, I can register for the application by entering my email, full name, password, and confirming my password
   * See a signup button that prompts inputs for username, email, password, confirm password, and complete signup button
   * Enter a full name
