@@ -1,5 +1,5 @@
 ### Sign-up
-* A user can register for the application by entering their full name, email, password, and confirm password
+* A user can register for the application by entering their username, full name, email, password, and confirm password
   * See a signup button that prompts inputs for username, email, password, confirm password, and complete signup button
   * See input for full name
   * See input for an email
@@ -34,6 +34,8 @@
   * See input for Location
   * See input for Date
   * See input for Time
+  * See input for max guests
+  * See drop down for the event type with options: Private, Public
   * See text-area for description where the user can enter more details about the potluck event
   * See the 'Create Event' button which will post the new event to DB 
   * Be redirected to user dashboard upon creating a new event
