@@ -1,15 +1,12 @@
 ### Registration
-* As a USER, I can register for the application by entering my email, password, confirming my password, and choose the difficulty level
-  * See a signup button that prompts inputs for username, email, password, confirm password, choose the difficulty level, and complete signup button
-  * Enter a unique username
+* As a USER, I can register for the application by entering my email, full name, password, and confirming my password
+  * See a signup button that prompts inputs for username, email, password, confirm password, and complete signup button
+  * Enter a full name
   * Enter an email
   * Enter a password
   * Enter a hashed password
   * See a 'Complete Signup' button
   * Redirects to user home upon successful registration validation
-* At registration, I can choose my difficulty which affects my starting balance. Novice[$100,000] -- Advanced[$10,000] -- Expert[$1,000] -- Custom [Any Amount]
-  * Select difficulty level from a dropdown menu: Novice, Advanced, Expert, Custom
-  * User can enter any amount of starting money for Custom input
 
 ### Login
 * As a USER, I can log into the application by entering my email or username and password, and be redirected to the user home page.
