@@ -16,32 +16,28 @@
   * Redirects the user to the user home page once they click the login button with the correct username/email and password
 
 ### Dashboard
-* A logged in user can see a navbar on the top of the page consisting of the logo icon, 'My Events', and logout button
+* A logged-in user can see a navbar on the top of the page consisting of the logo icon, 'Event' and logout button
   * See a 'Logout' button on user home page
   * Clicking 'Logout' will end the user's session and be redirected to the splash page
   * Clicking the logo icon will redirect the user to the user's dashboard
   * See displays of upcoming potluck events on the main page
   * User can click on any of these events
-* As a LOGGED IN USER, I can view my Dashboard with a summary of my assets/stock.
-  * See a section located under the navbar which displays sections of all the stocks that the user has invested in
-  * Be able to click each individual stock that renders details on selected stock
-* As a LOGGED IN USER, I can individually view my asset/stock balance.
-* As a LOGGED IN USER, I can buy and sell my stock.
-  * See a 'Buy' button next to each stock that I currently have in my portfolio
-  * Clicking 'Buy' will allow user to buy more of the selected stock
-  * See a 'Sell' button next to each stock that I currently have in my portfolio
-  * Clicking 'Sell' will allow user to sell the selected stock
 
-### Events
-* As a USER, I can view individual stock details
-  * Click on my specific asset which will display the asset detail.
-  * Click to buy the stock
-  * If I own stock, I can click to sell my shares.
+### Event
+* A logged-in user can create a new potluck event by clicking on 'Event' in the navbar
+  * Clicking 'Event' will trigger a new potluck event form
+  * See input for Title
+  * See input for Location
+  * See input for Date
+  * See input for Time
+  * See text-area for description where the user can enter more details about the potluck event
+  * See the 'Create Event' button which will post the new event to db 
+  * Be redirected to user dashboard upon creating a new event
 
 ### Eventlist
-* As a LOGGED IN USER, I can view my watchlist which will include stocks that I have saved.
-  * See a section on the right side of the page with user's saved stock
-  * Each stock will be a small display of the current price and spark chart of that stock
+* A logged-in user will see a 'My Events' display on the right side of the page which will include all the events that the logged-in user plan's to attend
+  * See a section on the right side that displays details of the events that the user will attend
+  * User will be able to edit and delete parts of the event
 
 ### Foodlist
 * As a USER, I can search for real-time stock prices
